@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" fill="none">
+  <rect width="400" height="240" rx="12" fill="#e9eefb"/>
+  <g fill="#c7d7fa">
+    <rect x="24" y="24" width="120" height="80" rx="8" />
+    <rect x="156" y="24" width="220" height="80" rx="8" />
+  </g>
+  <text x="50%" y="60%" dominant-baseline="middle" text-anchor="middle" fill="#9bb4f7" font-family="Arial" font-size="18">Image</text>
+</svg>
