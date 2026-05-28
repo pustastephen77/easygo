@@ -32,7 +32,6 @@ POST /api/bookings - Create booking
 POST /api/payments/create-session - Payment processing
 Plus 10+ more endpoints
 
-
  Project Structure
 
  d:\easygo\
